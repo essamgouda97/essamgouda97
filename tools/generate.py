@@ -511,7 +511,7 @@ def build_readme(site: dict, posts: list[dict]) -> str:
             lines.append("  <tr>")
             lines.append(f'    <td width="96" align="center" valign="middle">{icon_pic}</td>')
             lines.append(
-                f"    <td><strong>{html.escape(name)}</strong>{link_html}<br>{text}{made_html}</td>"
+                f'    <td width="780"><strong>{html.escape(name)}</strong>{link_html}<br>{text}{made_html}</td>'
             )
             lines.append("  </tr>")
         lines.append("</table>")
